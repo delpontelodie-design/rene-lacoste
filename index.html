@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>René Lacoste - L'Exposé de Théo</title>
+    <style>
+        :root {
+            --lacoste-green: #004526;
+            --tennis-white: #f8f9fa;
+            --accent-red: #e30613;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--tennis-white);
+            margin: 0;
+        }
+
+        header {
+            background-color: var(--lacoste-green);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-red);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--lacoste-green);
+            border-left: 5px solid var(--lacoste-green);
+            padding-left: 1rem;
+            margin-top: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: var(--lacoste-green);
+        }
+
+        blockquote {
+            font-style: italic;
+            font-size: 1.2rem;
+            text-align: center;
+            border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc;
+            padding: 20px;
+            margin: 40px 0;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Biographie de René Lacoste</h1>
+    <p>Par Théo TARDIVEL DELPONT</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Son identité</h2>
+        <div class="grid">
+            <div>
+                <p>Né le 2 juillet 1904 à Paris dans le 10ème arrondissement (France).</p>
+                <p>Mort le 12 octobre 1996 à St Jean – de – Luz (pays basque) à 92 ans.</p>
+                <p>Il est décédé d’une bronchite chronique et d’un cancer.</p>
+            </div>
+            <div>
+                <p>Il a connu les 2 guerres : il avait 10 ans pendant la 1ère guerre et 35 ans pendant la 2ème.</p>
+                <p>Il s’est marié en 1930 à l’âge de 26 ans avec une golfeuse. Ils ont eu 4 enfants.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Son époque</h2>
+        <p>Il a connu la IIIème république jusqu’en 1940 puis la IVème entre 1946 et 1958 et après la Vème république comme aujourd’hui.</p>
+        <p>À son époque, on se déplaçait à vélo, en voiture ou en train. Ils communiquaient avec les journaux, la radio et le courrier.</p>
+    </section>
+
+    <section>
+        <h2>Sa carrière de sportif</h2>
+        <ul>
+            <li>À 21 ans il arrête ses études à polytechnique pour se consacrer à sa carrière dans le tennis.</li>
+            <li>Désigné meilleur joueur du monde en 1926 et 1927.</li>
+            <li>Il a gagné 3 fois les internationaux de France de tennis, 2 fois le tournoi de wimbledon, 2 fois l’US Open, 2 coupes Davis et une médaille de bronze aux JO.</li>
+            <li>Membre des « 4 mousquetaires du tennis français » avec Henri Cochet, Jean Borotra et Jacques Brugnon.</li>
+            <li>Surnommé <span class="highlight">« l’alligator »</span> car il avait un caractère tenace : il ne lâchait jamais sa proie.</li>
+            <li>Il arrête le tennis à l’âge de 25 ans en 1929 pour des problèmes de santé récurrents.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>L'ingénieur et l'industriel</h2>
+        <p><strong>Ses inventions :</strong></p>
+        <ul>
+            <li>1928 : une machine à lancer les balles.</li>
+            <li>1960 : une pastille anti-vibration.</li>
+            <li>1963 : une 1ère raquette de tennis en acier.</li>
+        </ul>
+        <p><strong>La marque Lacoste :</strong></p>
+        <p>En 1933, il crée une marque de textile de haute qualité portant son nom dont le logo est un crocodile. À partir de 1950, il exporte dans le monde entier.</p>
+    </section>
+
+    <blockquote>
+        « Confiance, ténacité, persévérance, rigueur. Avec de telles armes, chacun peut construire sa vie. » <br>
+        <strong>— René Lacoste</strong>
+    </blockquote>
+
+</div>
+
+<footer>
+    <p>Sources : Wikipédia, Livre « René Lacoste » de Laurence Benaïm</p>
+    <p>&copy; 2026 - Exposé de Théo Tardivel Delpont</p>
+</footer>
+
+</body>
+</html>
